@@ -13,7 +13,7 @@ An entry for make.fun's [**tiny-checkers-01-run-20261201** bounty](https://make.
 - Evaluation: material plus piece-square tables, mobility, tempo, and a trade term that grows as pieces come off
 - Deterministic: the same position always gets the same move
 - Perft verified: startpos 7 / 49 / 302 / 1469 / 7361 at depths 1–5; movegen cross-checked against the kit env on 100+ positions, 0 mismatches
-- Speed on 1 CPU: ~60k nodes/s, ~0.25 s a move at the 15k-node budget
+- Speed on 1 CPU: ~60k nodes/s, ~0.25 s a move at the 12k-node budget
 - Resilience: every HTTP call is wrapped; a rejected move is retried once after resyncing from /game, and only that game is resigned if it fails again; every move is checked against the env's legal_moves list before it is sent
 
 ## Build
