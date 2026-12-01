@@ -18,7 +18,11 @@ An entry for make.fun's [**tiny-checkers-01-run-20261201** bounty](https://make.
 
 ## Build
 
-`main.py` (4,086 bytes) is packed from the readable source with lzma preset 9 + base85. Python 3.13 standard library only, no model calls.
+`main.py` (3,485 bytes) is packed from the readable source with the kit's `makefun compress` (makefun-compress/v1 stub around an LZMA stream). Python 3.13 standard library only, no model calls.
+
+## Trial-0 lokal (1 Des 2026)
+
+Trial lokal 24 game di env server kit (taskset 1 CPU), versi final v1.2: **Elo 1.152** — 7 menang / 13 seri / 4 kalah. `main.py` 4.086 byte, rata-rata ~0,18 detik/langkah (batas 10 detik/langkah). Perft posisi awal kedalaman 1–4: 7 / 49 / 302 / 1469.
 
 ## Play
 
